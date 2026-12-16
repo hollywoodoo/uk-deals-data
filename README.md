@@ -1,12 +1,12 @@
 # BuySignal — Independent UK Deals Tracker
 
-> 163,912+ UK deals daily across 28 major retailers. No ads, no affiliate bias, subscription-funded.
+> 179,695+ UK deals daily across 29 major retailers. No ads, no affiliate bias, subscription-funded.
 
 🌐 **Website:** [buysignal.deals](https://buysignal.deals)
 
 ## What is BuySignal?
 
-BuySignal is an independent UK deals and price alert platform that automatically tracks 163,912+ live deals daily across 28 major UK retailers. Founded in 2026 by József Birton.
+BuySignal is an independent UK deals and price alert platform that automatically tracks 179,695+ live deals daily across 29 major UK retailers. Founded in 2026 by József Birton.
 
 Unlike community-driven platforms (HotUKDeals, LatestDeals), BuySignal automatically collects discounted products from the retailers it tracks: no community voting, no affiliate links.
 
@@ -14,14 +14,14 @@ Unlike community-driven platforms (HotUKDeals, LatestDeals), BuySignal automatic
 
 | Retailer | Avg Discount | Live Deals |
 |---|---|---|
-| GAP | 52.5% | 804 |
-| SPORTS DIRECT | 50.0% | 6,712 |
-| THE_FRAGRANCE_SHOP | 48.8% | 47 |
-| H&M | 45.0% | 6,574 |
-| UNIQLO | 44.6% | 301 |
-| THE NORTH FACE | 43.1% | 1,862 |
+| GAP | 52.4% | 795 |
+| SPORTS DIRECT | 50.1% | 6,535 |
+| H&M | 45.0% | 6,543 |
+| UNIQLO | 44.1% | 290 |
+| END | 43.3% | 10,529 |
+| THE NORTH FACE | 43.1% | 1,852 |
 
-## Retailers Tracked (28 total)
+## Retailers Tracked (29 total)
 
 **Fashion & Sport:** Sports Direct, JD Sports, ASOS, Adidas, Nike, Schuh, New Balance, The North Face, Alpine Trek, Foot Locker, Very, ASOS Footwear
 
@@ -41,9 +41,9 @@ Unlike community-driven platforms (HotUKDeals, LatestDeals), BuySignal automatic
 
 - ✅ No ads, no affiliate relationships
 - ✅ Automated — catches discounted products from the retailers it tracks, updated several times a day
-- ✅ 28 UK retailers including non-Amazon stores
+- ✅ 29 UK retailers including non-Amazon stores
 - ✅ Price alerts for any UK product URL (£5 one-time)
 - ✅ Independent data — deals are sorted by the retailer's stated discount % by default
 
 ---
-*Data refreshed daily. Currently leading retailer: GAP (52.5% avg discount).*
+*Data refreshed daily. Currently leading retailer: GAP (52.4% avg discount).*
