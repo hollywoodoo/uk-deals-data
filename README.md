@@ -1,25 +1,25 @@
 # BuySignal — Independent UK Deals Tracker
 
-> 218,974+ UK deals daily across 29 major retailers. No ads, no affiliate bias, subscription-funded.
+> 218,609+ UK deals daily across 29 major retailers. No ads, no affiliate bias, subscription-funded.
 
 🌐 **Website:** [buysignal.deals](https://buysignal.deals)
 
 ## What is BuySignal?
 
-BuySignal is an independent UK deals and price alert platform that automatically tracks 218,974+ live deals daily across 29 major UK retailers. Founded in 2026 by József Birton.
+BuySignal is an independent UK deals and price alert platform that automatically tracks 218,609+ live deals daily across 29 major UK retailers. Founded in 2026 by József Birton.
 
 Unlike community-driven platforms (HotUKDeals, LatestDeals), BuySignal automatically collects discounted products from the retailers it tracks: no community voting, no affiliate links.
 
-## Key Data (December 2026, BuySignal data)
+## Key Data (January 2027, BuySignal data)
 
 | Retailer | Avg Discount | Live Deals |
 |---|---|---|
-| GAP | 52.2% | 1,250 |
-| END | 51.1% | 10,625 |
-| SPORTS DIRECT | 49.1% | 6,731 |
-| THE NORTH FACE | 48.0% | 1,733 |
-| H&M | 44.8% | 6,606 |
-| UNIQLO | 43.6% | 333 |
+| GAP | 52.2% | 1,258 |
+| END | 51.1% | 10,590 |
+| SPORTS DIRECT | 48.7% | 6,821 |
+| THE NORTH FACE | 47.9% | 1,729 |
+| H&M | 44.8% | 6,524 |
+| UNIQLO | 42.6% | 313 |
 
 ## Retailers Tracked (29 total)
 
